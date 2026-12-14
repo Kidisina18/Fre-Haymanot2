@@ -1,0 +1,1056 @@
+=========================================================================
+Sections & Cards
+========================================================================== */
+.section {
+padding: 4.5rem 0;
+}
+
+.section-alt {
+background-color: var(--pure-white);
+}
+
+.section-header {
+text-align: center;
+max-width: 720px;
+margin: 0 auto 3rem;
+}
+
+.section-tag {
+color: var(--dark-green);
+font-weight: 700;
+font-size: 0.85rem;
+text-transform: uppercase;
+letter-spacing: 1px;
+display: block;
+margin-bottom: 0.4rem;
+}
+
+.section-header h2 {
+font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+margin-bottom: 0.75rem;
+}
+
+.gold-divider {
+width: 68px;
+height: 3.5px;
+background: var(--royal-gold);
+margin: 0.75rem auto 0;
+border-radius: 2px;
+}
+
+.grid-3 {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 1.75rem;
+}
+
+.grid-2 {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+gap: 2rem;
+}
+
+.card {
+background: var(--pure-white);
+border: 1px solid var(--border-color);
+border-radius: var(--radius-md);
+padding: 1.85rem;
+box-shadow: var(--shadow-sm);
+transition: var(--transition);
+display: flex;
+flex-direction: column;
+}
+
+.card:hover {
+transform: translateY(-4px);
+box-shadow: var(--shadow-md);
+border-color: var(--royal-gold);
+}
+
+.card-badge {
+display: inline-block;
+align-self: flex-start;
+background: var(--gold-tint);
+color: var(--navy-primary);
+border: 1px solid rgba(212, 175, 55, 0.4);
+padding: 0.25rem 0.75rem;
+border-radius: 4px;
+font-size: 0.8rem;
+font-weight: 600;
+margin-bottom: 0.85rem;
+}
+
+.card-badge.green {
+background: rgba(20, 83, 45, 0.1);
+color: var(--dark-green);
+border-color: rgba(20, 83, 45, 0.25);
+}
+
+.card h3 {
+font-size: 1.22rem;
+margin-bottom: 0.65rem;
+}
+
+.card p {
+color: var(--slate-text);
+font-size: 0.95rem;
+margin-bottom: 1.25rem;
+flex: 1;
+}
+
+.card-meta {
+font-size: 0.85rem;
+color: var(--muted-text);
+border-top: 1px solid var(--border-color);
+padding-top: 0.85rem;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+/* ==========================================================================
+Forms & Registration
+========================================================================== */
+.form-wrapper {
+max-width: 780px;
+margin: 0 auto;
+background: var(--pure-white);
+padding: 2.5rem;
+border-radius: var(--radius-lg);
+box-shadow: var(--shadow-md);
+border-top: 5px solid var(--royal-gold);
+}
+
+.form-grid {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 1.35rem;
+}
+
+.form-group {
+display: flex;
+flex-direction: column;
+margin-bottom: 1.25rem;
+}
+
+.form-group.full {
+grid-column: 1 / -1;
+}
+
+label {
+font-weight: 600;
+color: var(--navy-primary);
+margin-bottom: 0.45rem;
+font-size: 0.93rem;
+}
+
+.required-star {
+color: var(--danger);
+}
+
+input, select, textarea {
+width: 100%;
+padding: 0.78rem 1rem;
+border: 1.5px solid var(--border-color);
+border-radius: var(--radius-sm);
+font-family: var(--font-ethiopic);
+font-size: 0.95rem;
+color: var(--navy-dark);
+background: var(--off-white);
+transition: var(--transition);
+}
+
+input:focus, select:focus, textarea:focus {
+outline: none;
+border-color: var(--royal-gold);
+background: var(--pure-white);
+box-shadow: 0 0 0 3px var(--gold-tint);
+}
+
+.checkbox-row {
+display: flex;
+align-items: flex-start;
+gap: 0.75rem;
+margin: 1rem 0 1.5rem;
+}
+
+.checkbox-row input[type="checkbox"] {
+width: 20px;
+height: 20px;
+margin-top: 0.2rem;
+accent-color: var(--dark-green);
+}
+
+.alert {
+padding: 1rem 1.25rem;
+border-radius: var(--radius-sm);
+margin-bottom: 1.5rem;
+font-weight: 500;
+display: none;
+}
+
+.alert.show {
+display: block;
+}
+
+.alert-success {
+background: #DCFCE7;
+color: var(--dark-green);
+border: 1px solid #86EFAC;
+}
+
+.alert-error {
+background: #FEE2E2;
+color: var(--danger);
+border: 1px solid #FCA5A5;
+}
+
+/* ==========================================================================
+CTA Banner & Footer
+========================================================================== */
+.cta-banner {
+background: linear-gradient(135deg, var(--dark-green), var(--navy-primary));
+color: var(--pure-white);
+padding: 4rem 1.5rem;
+text-align: center;
+}
+
+.cta-banner h2 {
+color: var(--royal-gold);
+font-size: clamp(1.6rem, 3vw, 2.25rem);
+margin-bottom: 0.85rem;
+}
+
+.cta-banner p {
+max-width: 650px;
+margin: 0 auto 1.85rem;
+color: rgba(255, 255, 255, 0.9);
+}
+
+.footer {
+background-color: var(--navy-dark);
+color: rgba(255, 255, 255, 0.82);
+padding: 4rem 0 1.5rem;
+border-top: 4px solid var(--royal-gold);
+}
+
+.footer-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+gap: 2.5rem;
+margin-bottom: 2.5rem;
+}
+
+.footer h4 {
+color: var(--royal-gold);
+margin-bottom: 1.1rem;
+font-size: 1.05rem;
+}
+
+.footer ul {
+list-style: none;
+}
+
+.footer ul li {
+margin-bottom: 0.55rem;
+}
+
+.footer ul a:hover {
+color: var(--royal-gold);
+padding-left: 4px;
+}
+
+.footer-bottom {
+border-top: 1px solid rgba(255, 255, 255, 0.12);
+padding-top: 1.5rem;
+text-align: center;
+font-size: 0.88rem;
+color: rgba(255, 255, 255, 0.65);
+}
+
+/* ==========================================================================
+Responsive Mobile Breakpoints
+========================================================================== */
+@media (max-width: 992px) {
+.mobile-toggle {
+display: block;
+}
+
+.nav-links {
+display: none;
+position: absolute;
+top: 78px;
+left: 0;
+width: 100%;
+background: var(--navy-dark);
+flex-direction: column;
+align-items: flex-start;
+padding: 1.25rem 1.5rem;
+gap: 0.85rem;
+border-bottom: 2px solid var(--royal-gold);
+}
+
+.nav-links.open {
+display: flex;
+}
+}
+
+@media (max-width: 680px) {
+.form-grid {
+grid-template-columns: 1fr;
+}
+.form-wrapper {
+padding: 1.5rem;
+}
+}---
+
+### File 2: `frontend/js/i18n.js`
+*Create this file inside `fre-haymanot/frontend/js/i18n.js`. It handles full Amharic (default) and English translations across every menu, form, button, and message.*
+
+```javascript
+/* ==========================================================================
+   FRE HAYMANOT SUNDAY SCHOOL - Bilingual Dictionary (Amharic Default / English)
+   ========================================================================== */
+
+const TRANSLATIONS = {
+  am: {
+    brand_am: "ፍሬ ሀይማኖት",
+    brand_en: "FRE HAYMANOT SUNDAY SCHOOL",
+    lang_switch: "English",
+
+    // Navigation
+    nav_home: "መነሻ",
+    nav_about: "ስለ እኛ",
+    nav_departments: "ክፍላት",
+    nav_lessons: "ትምህርተ ሃይማኖት",
+    nav_events: "መርሐ ግብራት",
+    nav_news: "ዜና እና ማስታወቂያ",
+    nav_gallery: "ማዕከለ ስዕላት",
+    nav_register: "የአባልነት ምዝገባ",
+    nav_contact: "ያግኙን",
+    nav_admin: "አስተዳዳሪ",
+
+    // Hero
+    hero_badge: "በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን",
+    hero_title: "እንኳን ወደ ፍሬ ሀይማኖት ሰንበት ት/ቤት በደህና መጡ።",
+    hero_subtitle: "በሃይማኖት የጸና፣ በምግባር የቀና እና ለቤተ ክርስቲያንና ለሀገር የሚተጋ ትውልድ በማፍራት ላይ እንገኛለን።",
+    btn_join: "አባል ይሁኑ (ይመዝገቡ)",
+    btn_learn_more: "ስለ እኛ የበለጠ ይወቁ",
+
+    // Homepage Sections
+    about_tag: "ማንነታችን",
+    about_title: "ስለ ፍሬ ሀይማኖት ሰንበት ት/ቤት",
+    about_desc: "ፍሬ ሀይማኖት ሰንበት ት/ቤት ወጣቶችንና ሕፃናትን በቅድስት ቤተ ክርስቲያን ዶግማ፣ ቀኖና እና ትውፊት መሠረት በማስተማር መንፈሳዊ ሕይወታቸውን የሚያሳድጉበት የአገልግሎት ማዕከል ነው። [የቤተ ክርስቲያኑ ዝርዝር ታሪክ እዚህ ይገባል]",
+
+    events_tag: "መርሐ ግብራት",
+    events_title: "መጪ መንፈሳዊ መርሐ ግብራት",
+    news_tag: "ማስታወቂያዎች",
+    news_title: "የቅርብ ጊዜ ዜናዎች እና ማስታወቂያዎች",
+    lessons_tag: "መንፈሳዊ ማዕድ",
+    lessons_title: "ተለይተው የቀረቡ የመጽሐፍ ቅዱስ ትምህርቶች",
+
+    cta_title: "የሰንበት ትምህርት ቤታችን አባል በመሆን ያገልግሉ",
+    cta_desc: "በመዝሙር፣ በትምህርት፣ በልማት እና በተለያዩ መንፈሳዊ ክፍላት ውስጥ በመሳተፍ በረከትን ይሳተፉ።",
+
+    // Registration Page
+    reg_page_title: "የአባልነት መመዝገቢያ ቅጽ",
+    reg_page_sub: "የፍሬ ሀይማኖት ሰንበት ት/ቤት አባል ለመሆን ከታች ያለውን ቅጽ በትክክል ይሙሉ።",
+    lbl_fullname: "ሙሉ ስም (ከነአያት)",
+    lbl_phone: "ስልክ ቁጥር",
+    lbl_email: "ኢሜይል (አማራጭ)",
+    lbl_gender: "ጾታ (አማራጭ)",
+    opt_select: "ይምረጡ...",
+    opt_male: "ወንድ",
+    opt_female: "ሴት",
+    lbl_age: "የዕድሜ ክልል",
+    age_children: "ሕፃናት (ከ12 ዓመት በታች)",
+    age_youth: "ወጣቶች (13 - 25 ዓመት)",
+    age_adult: "ጎልማሶች (ከ25 ዓመት በላይ)",
+    lbl_parish: "አጥቢያ ቤተ ክርስቲያን / ደብር",
+    lbl_dept: "መሳተፍ የሚፈልጉት ክፍል",
+    dept_choir: "መዝሙር ክፍል",
+    dept_education: "ትምህርት ክፍል",
+    dept_charity: "በጎ አድራጎት እና ልማት ክፍል",
+    dept_media: "ሚዲያ እና ኪነ-ጥበብ ክፍል",
+    dept_children: "ሕፃናት ክፍል",
+    lbl_address: "መኖሪያ አድራሻ (አማራጭ)",
+    lbl_reason: "አባል ለመሆን የፈለጉበት ምክንያት",
+    lbl_consent: "የሰንበት ትምህርት ቤቱን ደንብና ሥርዓት አክብሬ ለማገልገል ፈቃደኛ ነኝ፤ መረጃዬም ለአስተዳደራዊ አገልግሎት ብቻ እንዲውል እስማማለሁ።",
+    btn_submit_reg: "ምዝገባውን አጠናቅቅ",
+    msg_submitting: "ምዝገባዎ በመላክ ላይ ነው... እባክዎ ይጠብቁ።",
+    msg_reg_success: "ምዝገባዎ በተሳካ ሁኔታ ተጠናቋል! የሰንበት ት/ቤቱ አስተዳደር በቅርቡ ያገኝዎታል።",
+    msg_reg_error: "ስህተት ተፈጥሯል፦ እባክዎ መረጃዎን አረጋግጠው እንደገና ይሞክሩ።",
+
+    // Footer
+    footer_about: "በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን ሥር የሚገኝ መንፈሳዊ የወጣቶችና የሕፃናት ማዕከል።",
+    footer_links: "ፈጣን ሊንኮች",
+    footer_contact: "አድራሻ እና መገናኛ",
+    footer_address: "አድራሻ፦ [የአጥቢያ ቤተ ክርስቲያን አድራሻ እዚህ ይገባል]",
+    footer_phone: "ስልክ፦ [የሰንበት ት/ቤት ስልክ ቁጥር]",
+    footer_rights: "© 2026 ፍሬ ሀይማኖት ሰንበት ት/ቤት (FRE HAYMANOT Sunday School). መብቱ በሕግ የተጠበቀ ነው።"
+  },
+
+  en: {
+    brand_am: "ፍሬ ሀይማኖት",
+    brand_en: "FRE HAYMANOT SUNDAY SCHOOL",
+    lang_switch: "አማርኛ",
+
+    // Navigation
+    nav_home: "Home",
+    nav_about: "About Us",
+    nav_departments: "Departments",
+    nav_lessons: "Bible Lessons",
+    nav_events: "Events",
+    nav_news: "News & Announcements",
+    nav_gallery: "Gallery",
+    nav_register: "Register",
+    nav_contact: "Contact Us",
+    nav_admin: "Admin",
+
+    // Hero
+    hero_badge: "Ethiopian Orthodox Tewahedo Church",
+    hero_title: "Welcome to FRE HAYMANOT Sunday School.",
+    hero_subtitle: "Nurturing a generation grounded in Orthodox faith, Christian virtue, and dedicated service to the Church and community.",
+    btn_join: "Become a Member",
+    btn_learn_more: "Discover More",
+
+    // Homepage Sections
+    about_tag: "WHO WE ARE",
+    about_title: "About FRE HAYMANOT Sunday School",
+    about_desc: "FRE HAYMANOT Sunday School is a spiritual educational center dedicated to teaching children and youth the dogma, canon, and sacred traditions of the Ethiopian Orthodox Tewahedo Church. [Insert specific parish history here]",
+
+    events_tag: "PROGRAMS",
+    events_title: "Upcoming Spiritual Events",
+    news_tag: "UPDATES",
+    news_title: "Latest News & Announcements",
+    lessons_tag: "SPIRITUAL NOURISHMENT",
+    lessons_title: "Featured Bible Lessons",
+
+    cta_title: "Serve With Us as a Sunday School Member",
+    cta_desc: "Participate in Choir, Sacred Education, Charity, and Media departments to grow in faith and fellowship.",
+
+    // Registration Page
+    reg_page_title: "Member Registration Form",
+    reg_page_sub: "Complete the form below accurately to register as a member of FRE HAYMANOT Sunday School.",
+    lbl_fullname: "Full Name",
+    lbl_phone: "Phone Number",
+    lbl_email: "Email Address (Optional)",
+    lbl_gender: "Gender (Optional)",
+    opt_select: "Select...",
+    opt_male: "Male",
+    opt_female: "Female",
+    lbl_age: "Age Group",
+    age_children: "Children (Under 12)",
+    age_youth: "Youth (13 - 25)",
+    age_adult: "Adults (Over 25)",
+    lbl_parish: "Church or Parish",
+    lbl_dept: "Preferred Department",
+    dept_choir: "Hymns & Choir Department",
+    dept_education: "Sacred Education Department",
+    dept_charity: "Charity & Development Department",
+    dept_media: "Media & Arts Department",
+    dept_children: "Children's Ministry Department",
+    lbl_address: "Residential Address (Optional)",
+    lbl_reason: "Reason for Registration",
+    lbl_consent: "I agree to abide by the rules and spiritual discipline of the Sunday School and consent to my data being used strictly for administrative purposes.",
+    btn_submit_reg: "Complete Registration",
+    msg_submitting: "Submitting your registration... Please wait.",
+    msg_reg_success: "Registration completed successfully! The Sunday School administration will contact you soon.",
+    msg_reg_error: "An error occurred: Please verify your inputs and try again.",
+
+    // Footer
+    footer_about: "A spiritual youth and children's ministry under the Ethiopian Orthodox Tewahedo Church.",
+    footer_links: "Quick Links",
+    footer_contact: "Contact Information",
+    footer_address: "Address: [Insert Parish Location Here]",
+    footer_phone: "Phone: [Insert Official Phone Number]",
+    footer_rights: "© 2026 FRE HAYMANOT Sunday School (ፍሬ ሀይማኖት ሰንበት ት/ቤት). All Rights Reserved."
+  }
+};/* ==========================================================================
+   FRE HAYMANOT SUNDAY SCHOOL - Core Frontend Logic & API Connector
+   ========================================================================== */
+
+// Automatically uses localhost during Windows testing, and your Render URL in production
+const API_BASE_URL = window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1"
+  ? "[http://127.0.0.1:8000/api](http://127.0.0.1:8000/api)"
+  : "[https://fre-haymanot-api.onrender.com/api](https://fre-haymanot-api.onrender.com/api)"; // Replace with your live Render URL in Phase 11
+
+let currentLang = localStorage.getItem("fh_lang") || "am";
+
+document.addEventListener("DOMContentLoaded", () => {
+  applyLanguage(currentLang);
+  setupNavigation();
+  setupRegistrationForm();
+  loadDynamicContent();
+});
+
+/* --------------------------------------------------------------------------
+   1. Bilingual Language Switcher
+   -------------------------------------------------------------------------- */
+function applyLanguage(lang) {
+  currentLang = lang;
+  localStorage.setItem("fh_lang", lang);
+  document.documentElement.lang = lang;
+
+  const dict = TRANSLATIONS[lang] || TRANSLATIONS.am;
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (dict[key]) {
+      el.textContent = dict[key];
+    }
+  });
+
+  document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+    const key = el.getAttribute("data-i18n-placeholder");
+    if (dict[key]) {
+      el.placeholder = dict[key];
+    }
+  });
+}
+
+function toggleLanguage() {
+  const nextLang = currentLang === "am" ? "en" : "am";
+  applyLanguage(nextLang);
+}
+
+/* --------------------------------------------------------------------------
+   2. Mobile Navigation & Active Link Highlight
+   -------------------------------------------------------------------------- */
+function setupNavigation() {
+  const toggleBtn = document.getElementById("mobile-toggle");
+  const navLinks = document.getElementById("nav-links");
+
+  if (toggleBtn && navLinks) {
+    toggleBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+  }
+
+  const currentPage = window.location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".nav-links a").forEach((link) => {
+    if (link.getAttribute("href") === currentPage) {
+      link.classList.add("active");
+    }
+  });
+}
+
+/* --------------------------------------------------------------------------
+   3. Membership Registration Form Handler (Validation + Duplicate Lock)
+   -------------------------------------------------------------------------- */
+function setupRegistrationForm() {
+  const form = document.getElementById("registration-form");
+  if (!form) return;
+
+  let isSubmitting = false;
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (isSubmitting) return; // Prevent accidental double clicks
+
+    const alertBox = document.getElementById("form-alert");
+    const submitBtn = document.getElementById("submit-btn");
+    const dict = TRANSLATIONS[currentLang];
+
+    // Collect values
+    const payload = {
+      full_name: document.getElementById("full_name").value.trim(),
+      phone: document.getElementById("phone").value.trim(),
+      email: document.getElementById("email").value.trim() || null,
+      gender: document.getElementById("gender").value || null,
+      age_group: document.getElementById("age_group").value,
+      parish: document.getElementById("parish").value.trim(),
+      department: document.getElementById("department").value,
+      address: document.getElementById("address").value.trim() || null,
+      reason: document.getElementById("reason").value.trim(),
+      consent: document.getElementById("consent").checked
+    };
+
+    // Client-side validation
+    const phoneRegex = /^(\+251|0)[79]\d{8}$/;
+    if (!phoneRegex.test(payload.phone.replace(/\s+/g, ""))) {
+      showAlert(
+        alertBox,
+        currentLang === "am"
+          ? "እባክዎ ትክክለኛ የኢትዮጵያ ስልክ ቁጥር ያስገቡ (ለምሳሌ፦ 0911223344 ወይም +251911223344)።"
+          : "Please enter a valid Ethiopian phone number (e.g., 0911223344 or +251911223344).",
+        "error"
+      );
+      return;
+    }
+
+    if (!payload.consent) {
+      showAlert(
+        alertBox,
+        currentLang === "am"
+          ? "እባክዎ የስምምነት ሳጥኑን ምልክት ያድርጉ።"
+          : "Please check the consent box to proceed.",
+        "error"
+      );
+      return;
+    }
+
+    // Lock submission & show loading state
+    isSubmitting = true;
+    submitBtn.disabled = true;
+    submitBtn.textContent = dict.msg_submitting;
+    alertBox.className = "alert";
+
+    try {
+      const response = await fetch(`${API_BASE_URL}/register`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.detail || dict.msg_reg_error);
+      }
+
+      showAlert(alertBox, dict.msg_reg_success, "success");
+      form.reset();
+    } catch (err) {
+      showAlert(alertBox, err.message || dict.msg_reg_error, "error");
+    } finally {
+      isSubmitting = false;
+      submitBtn.disabled = false;
+      submitBtn.textContent = dict.btn_submit_reg;
+    }
+  });
+}
+
+function showAlert(el, message, type) {
+  if (!el) return;
+  el.textContent = message;
+  el.className = `alert show ${type === "success" ? "alert-success" : "alert-error"}`;
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+/* --------------------------------------------------------------------------
+   4. Dynamic Public Content Fetcher (Announcements & Events from Backend)
+   -------------------------------------------------------------------------- */
+async function loadDynamicContent() {
+  const newsContainer = document.getElementById("dynamic-news-list");
+  const eventsContainer = document.getElementById("dynamic-events-list");
+
+  if (newsContainer) {
+    try {
+      const res = await fetch(`${API_BASE_URL}/announcements`);
+      if (res.ok) {
+        const items = await res.json();
+        if (items.length > 0) {
+          newsContainer.innerHTML = items.map(item => `
+            <article class="card">
+              <span class="card-badge">${escapeHTML(item.category || "ማስታወቂያ")}</span>
+              <h3>${escapeHTML(item.title)}</h3>
+              <p>${escapeHTML(item.content)}</p>
+              <div class="card-meta">
+                <span>📅 ${new Date(item.created_at).toLocaleDateString()}</span>
+              </div>
+            </article>
+          `).join("");
+        }
+      }
+    } catch (_) {
+      // Keeps clean static placeholder cards if backend is offline
+    }
+  }
+
+  if (eventsContainer) {
+    try {
+      const res = await fetch(`${API_BASE_URL}/events`);
+      if (res.ok) {
+        const items = await res.json();
+        if (items.length > 0) {
+          eventsContainer.innerHTML = items.map(item => `
+            <article class="card">
+              <span class="card-badge green">📅 ${escapeHTML(item.event_date)}</span>
+              <h3>${escapeHTML(item.title)}</h3>
+              <p>${escapeHTML(item.description)}</p>
+              <div class="card-meta">
+                <span>📍 ${escapeHTML(item.location)}</span>
+              </div>
+            </article>
+          `).join("");
+        }
+      }
+    } catch (_) {
+      // Keeps clean static placeholder cards if backend is offline
+    }
+  }
+}
+
+function escapeHTML(str) {
+  if (!str) return "";
+  return str.replace(/[&<>"']/g, (m) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[m]));
+}<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ፍሬ ሀይማኖት ሰንበት ት/ቤት | FRE HAYMANOT Sunday School</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="ethiopian-ribbon"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-cross">✝</div>
+        <div class="brand-text">
+          <span class="brand-am" data-i18n="brand_am">ፍሬ ሀይማኖት</span>
+          <span class="brand-en" data-i18n="brand_en">FRE HAYMANOT SUNDAY SCHOOL</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">መነሻ</a></li>
+        <li><a href="about.html" data-i18n="nav_about">ስለ እኛ</a></li>
+        <li><a href="departments.html" data-i18n="nav_departments">ክፍላት</a></li>
+        <li><a href="lessons.html" data-i18n="nav_lessons">ትምህርተ ሃይማኖት</a></li>
+        <li><a href="events.html" data-i18n="nav_events">መርሐ ግብራት</a></li>
+        <li><a href="news.html" data-i18n="nav_news">ዜና እና ማስታወቂያ</a></li>
+        <li><a href="gallery.html" data-i18n="nav_gallery">ማዕከለ ስዕላት</a></li>
+        <li><a href="register.html" data-i18n="nav_register">የአባልነት ምዝገባ</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">ያግኙን</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLanguage()" data-i18n="lang_switch">English</button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <span class="hero-badge" data-i18n="hero_badge">በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን</span>
+        <h1 data-i18n="hero_title">እንኳን ወደ ፍሬ ሀይማኖት ሰንበት ት/ቤት በደህና መጡ።</h1>
+        <p data-i18n="hero_subtitle">በሃይማኖት የጸና፣ በምግባር የቀና እና ለቤተ ክርስቲያንና ለሀገር የሚተጋ ትውልድ በማፍራት ላይ እንገኛለን።</p>
+        <div class="hero-cta-group">
+          <a href="register.html" class="btn btn-gold" data-i18n="btn_join">አባል ይሁኑ (ይመዝገቡ)</a>
+          <a href="about.html" class="btn btn-outline-light" data-i18n="btn_learn_more">ስለ እኛ የበለጠ ይወቁ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="about_tag">ማንነታችን</span>
+          <h2 data-i18n="about_title">ስለ ፍሬ ሀይማኖት ሰንበት ት/ቤት</h2>
+          <div class="gold-divider"></div>
+        </div>
+        <div class="grid-2" style="align-items: center;">
+          <div>
+            <p style="font-size: 1.05rem; margin-bottom: 1.5rem;" data-i18n="about_desc">
+              ፍሬ ሀይማኖት ሰንበት ት/ቤት ወጣቶችንና ሕፃናትን በቅድስት ቤተ ክርስቲያን ዶግማ፣ ቀኖና እና ትውፊት መሠረት በማስተማር መንፈሳዊ ሕይወታቸውን የሚያሳድጉበት የአገልግሎት ማዕከል ነው። [የቤተ ክርስቲያኑ ዝርዝር ታሪክ እዚህ ይገባል]
+            </p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="about.html#history" class="btn btn-navy">ታሪካችን (Our History)</a>
+              <a href="about.html#mission" class="btn btn-green">ራዕይና ተልዕኮ (Mission & Vision)</a>
+            </div>
+          </div>
+          <div class="card" style="background: var(--navy-primary); color: var(--pure-white); border: 2px solid var(--royal-gold);">
+            <h3 style="color: var(--royal-gold); margin-bottom: 1rem;">የሳምንታዊ መርሐ ግብር ሰዓታት</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.85rem;">
+              <li><strong>እሑድ ጠዋት (Sunday Morning):</strong> ከቅዳሴ በኋላ — የአባላት መደበኛ ትምህርትና መዝሙር</li>
+              <li><strong>ቅዳሜ ከሰዓት (Saturday Afternoon):</strong> የሕፃናት ክፍል መርሐ ግብርና የአብነት ትምህርት</li>
+              <li><strong>ረቡዕ / ዓርብ (Midweek):</strong> የመዝሙር ልምምድ እና የመጽሐፍ ቅዱስ ጥናት</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="events_tag">መርሐ ግብራት</span>
+          <h2 data-i18n="events_title">መጪ መንፈሳዊ መርሐ ግብራት</h2>
+          <div class="gold-divider"></div>
+        </div>
+        <div class="grid-3" id="dynamic-events-list">
+          <article class="card">
+            <span class="card-badge green">📅 እሑድ መርሐ ግብር</span>
+            <h3>ሳምንታዊ የመጽሐፍ ቅዱስ ጥናትና ጉባኤ</h3>
+            <p>በሰንበት ት/ቤቱ አዳራሽ የሚካሄድ መደበኛ የትምህርተ ሃይማኖትና የመዝሙር መርሐ ግብር። [ዝርዝር ሰዓት እዚህ ይገባል]</p>
+            <div class="card-meta"><span>📍 የሰንበት ት/ቤት አዳራሽ</span></div>
+          </article>
+          <article class="card">
+            <span class="card-badge green">📅 ልዩ ጉባኤ</span>
+            <h3>የወጣቶች መንፈሳዊ የምክክርና የጸሎት ቀን</h3>
+            <p>ወጣቶች በመንፈሳዊ ሕይወታቸው የሚጠነክሩበት ልዩ የትምህርትና የውይይት መርሐ ግብር።</p>
+            <div class="card-meta"><span>📍 አጥቢያ ቤተ ክርስቲያን</span></div>
+          </article>
+          <article class="card">
+            <span class="card-badge green">📅 የበጎ አድራጎት</span>
+            <h3>የአረጋውያንና የሕፃናት መርጃ መርሐ ግብር</h3>
+            <p>በበጎ አድራጎት ክፍል አስተባባሪነት የሚከናወን የማኅበራዊ አገልግሎት ተግባር።</p>
+            <div class="card-meta"><span>📍 [ቦታው እዚህ ይገባል]</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Announcements -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="news_tag">ማስታወቂያዎች</span>
+          <h2 data-i18n="news_title">የቅርብ ጊዜ ዜናዎች እና ማስታወቂያዎች</h2>
+          <div class="gold-divider"></div>
+        </div>
+        <div class="grid-3" id="dynamic-news-list">
+          <article class="card">
+            <span class="card-badge">ማስታወቂያ</span>
+            <h3>የአዲስ አባላት ምዝገባ ተጀምሯል</h3>
+            <p>ፍሬ ሀይማኖት ሰንበት ት/ቤት አዲስ አባላትን በኦንላይን እና በአካል መመዝገብ ጀምሯል። አሁኑኑ ይመዝገቡ።</p>
+            <div class="card-meta"><span>📢 አስተዳደር ክፍል</span></div>
+          </article>
+          <article class="card">
+            <span class="card-badge">ትምህርት</span>
+            <h3>የአብነትና የግእዝ ትምህርት ምዝገባ</h3>
+            <p>የዜማ፣ የቅኔ እና የግእዝ ቋንቋ ትምህርት ለመከታተል የምትፈልጉ አባላት በትምህርት ክፍል ተመዝገቡ።</p>
+            <div class="card-meta"><span>📢 ትምህርት ክፍል</span></div>
+          </article>
+          <article class="card">
+            <span class="card-badge">መዝሙር</span>
+            <h3>የመዝሙር ልምምድ ሰዓት ማሻሻያ</h3>
+            <p>የመዝሙር ክፍል አባላት ሳምንታዊ ልምምድ በተሻሻለው የጊዜ ሰሌዳ መሠረት ይካሄዳል።</p>
+            <div class="card-meta"><span>📢 መዝሙር ክፍል</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Bible Lessons -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="lessons_tag">መንፈሳዊ ማዕድ</span>
+          <h2 data-i18n="lessons_title">ተለይተው የቀረቡ የመጽሐፍ ቅዱስ ትምህርቶች</h2>
+          <div class="gold-divider"></div>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-badge">ትምህርተ ሃይማኖት</span>
+            <h3>አምስቱ አዕማደ ምሥጢር</h3>
+            <p>የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን መሠረታዊ የእምነት ምሥጢራት ማብራሪያ።</p>
+            <a href="lessons.html" style="color: var(--dark-green); font-weight: 700;">ትምህርቱን ያንብቡ →</a>
+          </article>
+          <article class="card">
+            <span class="card-badge">ክርስቲያናዊ ሥነ-ምግባር</span>
+            <h3>የወጣትነት ዘመንና መንፈሳዊ ሕይወት</h3>
+            <p>ወጣቶች በዘመናዊው ዓለም ውስጥ ሃይማኖታቸውንና ሥነ-ምግባራቸውን እንዴት መጠበቅ እንደሚችሉ።</p>
+            <a href="lessons.html" style="color: var(--dark-green); font-weight: 700;">ትምህርቱን ያንብቡ →</a>
+          </article>
+          <article class="card">
+            <span class="card-badge">ታሪከ ቤተ ክርስቲያን</span>
+            <h3>የሰንበት ትምህርት ቤቶች ታሪክና ሚና</h3>
+            <p>የሰንበት ትምህርት ቤቶች አመሠራረትና በቤተ ክርስቲያን አገልግሎት ውስጥ ያላቸው ድርሻ።</p>
+            <a href="lessons.html" style="color: var(--dark-green); font-weight: 700;">ትምህርቱን ያንብቡ →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration CTA Banner -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2 data-i18n="cta_title">የሰንበት ትምህርት ቤታችን አባል በመሆን ያገልግሉ</h2>
+        <p data-i18n="cta_desc">በመዝሙር፣ በትምህርት፣ በልማት እና በተለያዩ መንፈሳዊ ክፍላት ውስጥ በመሳተፍ በረከትን ይሳተፉ።</p>
+        <a href="register.html" class="btn btn-gold" data-i18n="btn_join">አባል ይሁኑ (ይመዝገቡ)</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>ፍሬ ሀይማኖት ሰንበት ት/ቤት</h4>
+          <p data-i18n="footer_about">በኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተ ክርስቲያን ሥር የሚገኝ መንፈሳዊ የወጣቶችና የሕፃናት ማዕከል።</p>
+        </div>
+        <div>
+          <h4 data-i18n="footer_links">ፈጣን ሊንኮች</h4>
+          <ul>
+            <li><a href="about.html" data-i18n="nav_about">ስለ እኛ</a></li>
+            <li><a href="departments.html" data-i18n="nav_departments">ክፍላት</a></li>
+            <li><a href="lessons.html" data-i18n="nav_lessons">ትምህርተ ሃይማኖት</a></li>
+            <li><a href="register.html" data-i18n="nav_register">የአባልነት ምዝገባ</a></li>
+            <li><a href="admin.html" data-i18n="nav_admin">አስተዳዳሪ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-i18n="footer_contact">አድራሻ እና መገናኛ</h4>
+          <ul>
+            <li data-i18n="footer_address">አድራሻ፦ [የአጥቢያ ቤተ ክርስቲያን አድራሻ እዚህ ይገባል]</li>
+            <li data-i18n="footer_phone">ስልክ፦ [የሰንበት ት/ቤት ስልክ ቁጥር]</li>
+            <li>ኢሜይል፦ [info@frehaymanot.org]</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom" data-i18n="footer_rights">
+        © 2026 ፍሬ ሀይማኖት ሰንበት ት/ቤት (FRE HAYMANOT Sunday School). መብቱ በሕግ የተጠበቀ ነው።
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>የአባልነት ምዝገባ | FRE HAYMANOT Sunday School</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="ethiopian-ribbon"></div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <div class="brand-cross">✝</div>
+        <div class="brand-text">
+          <span class="brand-am" data-i18n="brand_am">ፍሬ ሀይማኖት</span>
+          <span class="brand-en" data-i18n="brand_en">FRE HAYMANOT SUNDAY SCHOOL</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" data-i18n="nav_home">መነሻ</a></li>
+        <li><a href="about.html" data-i18n="nav_about">ስለ እኛ</a></li>
+        <li><a href="departments.html" data-i18n="nav_departments">ክፍላት</a></li>
+        <li><a href="lessons.html" data-i18n="nav_lessons">ትምህርተ ሃይማኖት</a></li>
+        <li><a href="events.html" data-i18n="nav_events">መርሐ ግብራት</a></li>
+        <li><a href="news.html" data-i18n="nav_news">ዜና እና ማስታወቂያ</a></li>
+        <li><a href="gallery.html" data-i18n="nav_gallery">ማዕከለ ስዕላት</a></li>
+        <li><a href="register.html" data-i18n="nav_register">የአባልነት ምዝገባ</a></li>
+        <li><a href="contact.html" data-i18n="nav_contact">ያግኙን</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-btn" onclick="toggleLanguage()" data-i18n="lang_switch">English</button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1 data-i18n="reg_page_title">የአባልነት መመዝገቢያ ቅጽ</h1>
+        <p data-i18n="reg_page_sub">የፍሬ ሀይማኖት ሰንበት ት/ቤት አባል ለመሆን ከታች ያለውን ቅጽ በትክክል ይሙሉ።</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="form-wrapper">
+          <div id="form-alert" class="alert" role="alert"></div>
+
+          <form id="registration-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="full_name"><span data-i18n="lbl_fullname">ሙሉ ስም (ከነአያት)</span> <span class="required-star">*</span></label>
+                <input type="text" id="full_name" name="full_name" required minlength="3" maxlength="100" />
+              </div>
+
+              <div class="form-group">
+                <label for="phone"><span data-i18n="lbl_phone">ስልክ ቁጥር</span> <span class="required-star">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="0911223344" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email" data-i18n="lbl_email">ኢሜይል (አማራጭ)</label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com" />
+              </div>
+
+              <div class="form-group">
+                <label for="gender" data-i18n="lbl_gender">ጾታ (አማራጭ)</label>
+                <select id="gender" name="gender">
+                  <option value="" data-i18n="opt_select">ይምረጡ...</option>
+                  <option value="Male" data-i18n="opt_male">ወንድ</option>
+                  <option value="Female" data-i18n="opt_female">ሴት</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="age_group"><span data-i18n="lbl_age">የዕድሜ ክልል</span> <span class="required-star">*</span></label>
+                <select id="age_group" name="age_group" required>
+                  <option value="" data-i18n="opt_select">ይምረጡ...</option>
+                  <option value="Children" data-i18n="age_children">ሕፃናት (ከ12 ዓመት በታች)</option>
+                  <option value="Youth" data-i18n="age_youth">ወጣቶች (13 - 25 ዓመት)</option>
+                  <option value="Adult" data-i18n="age_adult">ጎልማሶች (ከ25 ዓመት በላይ)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="department"><span data-i18n="lbl_dept">መሳተፍ የሚፈልጉት ክፍል</span> <span class="required-star">*</span></label>
+                <select id="department" name="department" required>
+                  <option value="" data-i18n="opt_select">ይምረጡ...</option>
+                  <option value="Choir" data-i18n="dept_choir">መዝሙር ክፍል</option>
+                  <option value="Education" data-i18n="dept_education">ትምህርት ክፍል</option>
+                  <option value="Charity" data-i18n="dept_charity">በጎ አድራጎት እና ልማት ክፍል</option>
+                  <option value="Media" data-i18n="dept_media">ሚዲያ እና ኪነ-ጥበብ ክፍል</option>
+                  <option value="Children" data-i18n="dept_children">ሕፃናት ክፍል</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="parish"><span data-i18n="lbl_parish">አጥቢያ ቤተ ክርስቲያን / ደብር</span> <span class="required-star">*</span></label>
+                <input type="text" id="parish" name="parish" required maxlength="120" />
+              </div>
+
+              <div class="form-group">
+                <label for="address" data-i18n="lbl_address">መኖሪያ አድራሻ (አማራጭ)</label>
+                <input type="text" id="address" name="address" maxlength="150" />
+              </div>
+
+              <div class="form-group full">
+                <label for="reason"><span data-i18n="lbl_reason">አባል ለመሆን የፈለጉበት ምክንያት</span> <span class="required-star">*</span></label>
+                <textarea id="reason" name="reason" rows="4" required maxlength="500"></textarea>
+              </div>
+            </div>
+
+            <div class="checkbox-row">
+              <input type="checkbox" id="consent" name="consent" required />
+              <label for="consent" style="font-weight: 400; margin: 0;" data-i18n="lbl_consent">
+                የሰንበት ትምህርት ቤቱን ደንብና ሥርዓት አክብሬ ለማገልገል ፈቃደኛ ነኝ፤ መረጃዬም ለአስተዳደራዊ አገልግሎት ብቻ እንዲውል እስማማለሁ።
+              </label>
+            </div>
+
+            <button type="submit" id="submit-btn" class="btn btn-gold" style="width: 100%;" data-i18n="btn_submit_reg">
+              ምዝገባውን አጠናቅቅ
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" data-i18n="footer_rights">
+        © 2026 ፍሬ ሀይማኖት ሰንበት ት/ቤት (FRE HAYMANOT Sunday School). መብቱ በሕግ የተጠበቀ ነው።
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
